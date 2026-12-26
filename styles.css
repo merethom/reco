@@ -18,6 +18,8 @@
     --shadow: #000000;
     --transparent: transparent;
     --chip: #1c2616;
+    --font-mono: "JetBrains Mono", monospace;
+    --font-pixel: "Silkscreen", monospace;
 }
 
 *,
@@ -34,7 +36,7 @@ body {
 body {
     margin: 0;
     min-height: 100vh;
-    font-family: "JetBrains Mono", monospace;
+    font-family: var(--font-mono);
     font-weight: 420;
     line-height: 1.55;
     color: var(--ink);
@@ -53,9 +55,10 @@ main {
 .kicker {
     margin: 0 0 1rem;
     color: var(--ink-muted);
-    font-size: 0.72rem;
-    font-weight: 500;
-    letter-spacing: 0.28em;
+    font-family: var(--font-pixel);
+    font-size: 0.75rem;
+    font-weight: 400;
+    letter-spacing: 0.22em;
     text-align: center;
     text-transform: uppercase;
 }
@@ -103,9 +106,10 @@ h1 {
     display: block;
     margin: 0 0 0.55rem;
     color: var(--ink-muted);
-    font-size: 0.68rem;
-    font-weight: 520;
-    letter-spacing: 0.16em;
+    font-family: var(--font-pixel);
+    font-size: 0.7rem;
+    font-weight: 400;
+    letter-spacing: 0.12em;
     text-transform: uppercase;
 }
 
@@ -135,9 +139,10 @@ h1 {
 .tags button {
     cursor: pointer;
     padding: 0.28rem 0.55rem;
-    font-size: 0.68rem;
-    font-weight: 520;
-    letter-spacing: 0.08em;
+    font-family: var(--font-pixel);
+    font-size: 0.7rem;
+    font-weight: 400;
+    letter-spacing: 0.06em;
     text-transform: uppercase;
 }
 
@@ -153,7 +158,7 @@ h1 {
     color: var(--bg);
     background: var(--accent);
     border-color: var(--accent);
-    font-weight: 640;
+    font-weight: 400;
 }
 
 .sort-bar {
@@ -182,8 +187,9 @@ h1 {
     padding: 0.42rem 0.7rem;
     color: var(--ink);
     background: var(--surface-raised);
-    font-size: 0.74rem;
-    font-weight: 520;
+    font-family: var(--font-pixel);
+    font-size: 0.75rem;
+    font-weight: 400;
     letter-spacing: 0.08em;
     text-align: left;
     text-transform: uppercase;
@@ -215,13 +221,15 @@ h1 {
     list-style: none;
     background: var(--surface-raised);
     border: 1px solid var(--line-strong);
+    font-family: var(--font-pixel);
 }
 
 .select-menu [role="option"] {
     padding: 0.45rem 0.6rem;
     color: var(--ink-soft);
-    font-size: 0.72rem;
-    font-weight: 500;
+    font-family: var(--font-pixel);
+    font-size: 0.7rem;
+    font-weight: 400;
     letter-spacing: 0.06em;
     text-transform: uppercase;
     cursor: pointer;
@@ -273,10 +281,15 @@ summary {
     cursor: pointer;
     color: var(--ink);
     font-size: 0.82rem;
-    font-weight: 560;
-    letter-spacing: 0.06em;
+    font-weight: 400;
+    letter-spacing: 0.04em;
     list-style: none;
     text-transform: uppercase;
+}
+
+.card-title {
+    font-family: var(--font-pixel);
+    font-weight: 400;
 }
 
 summary::-webkit-details-marker {
@@ -309,10 +322,11 @@ details[open] .card-title {
     display: none;
 }
 
-.meta span:not(:empty) + span:not(:empty)::before,
-.meta span:not(:empty) + .link::before,
-.meta span:empty + span:not(:empty) + .link::before {
+.meta .creator:not(:empty)::after,
+.meta .length:not(:empty)::after {
     content: " · ";
+    color: var(--ink-muted);
+    text-decoration: none;
 }
 
 .description {
@@ -336,8 +350,10 @@ details[open] .card-title {
 
 .link {
     color: var(--accent);
-    text-decoration: underline;
-    text-underline-offset: 0.18em;
+    text-decoration-line: underline;
+    text-decoration-thickness: 1px;
+    text-decoration-skip-ink: none;
+    text-underline-offset: 0.22em;
 }
 
 :focus-visible {
