@@ -1,7 +1,7 @@
 {
     "a01": {
         "name": "Why everyone is (still) big mad about Harry Potter",
-        "description": "This one needs to be opened on YouTube directly.Lindsay Ellis explains why you shouldn't watch or support anything Harry Potter related.",
+        "description": "Lindsay Ellis explains why you shouldn't watch or support anything Harry Potter related.",
         "url": "https://www.youtube.com/watch?v=d6sUfXz84ig",
         "type": "video",
         "tags": ["history", "video essay", "politics"],
@@ -25,5 +25,32 @@
         "tags": ["history", "video essay", "finance", "FOSS"],
         "length": 4.5,
         "creator": "hbomberguy"
+    },
+    "a04": {
+        "name": "16th minute of fame: the backrooms",
+        "description": "The origins of the backrooms photo and the internet's obsession with it.",
+        "url": "https://open.spotify.com/episode/3Pe33xqSg55EcVZ2cOHUAY",
+        "type": "podcast",
+        "tags": ["history", "internet", "memes"],
+        "length": 1.5,
+        "creator": "Jamie Loftus"
+    },
+    "a05": {
+        "name": "Everyone is Lying to You for Money",
+        "description": "This was delightful. We think you'd enjoy.",
+        "url": "https://www.youtube.com/watch?v=pgyzoO8YAuk",
+        "type": "video",
+        "tags": ["history", "internet", "crypto", "documentary"],
+        "length": 1.5,
+        "creator": "Dir. Ben McKenzie"
+    },
+    "a06": {
+        "name": "The Absolute Debacle of 'Person of the Century'",
+        "description": "This was unexpectedly riveting, but so are all of Defunctland's videos..",
+        "url": "https://www.youtube.com/watch?v=X8nwrzf0OzA ",
+        "type": "video",
+        "tags": ["history", "y2k", "video essay"],
+        "length": 2,
+        "creator": "Defunctland"
     }
 }
