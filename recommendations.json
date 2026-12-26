@@ -1,0 +1,29 @@
+{
+    "a01": {
+        "name": "Why everyone is (still) big mad about Harry Potter",
+        "description": "This one needs to be opened on YouTube directly.Lindsay Ellis explains why you shouldn't watch or support anything Harry Potter related.",
+        "url": "https://www.youtube.com/watch?v=d6sUfXz84ig",
+        "type": "video",
+        "tags": ["history", "video essay", "politics"],
+        "length": 2,
+        "creator": "Lindsay Ellis"
+    },
+    "a02": {
+        "name": "Debunking Transphobia",
+        "description": "A incredibly good video essay that traces the modern origins of transphobia.",
+        "url": "https://www.youtube.com/watch?v=JiOc0r31-Os",
+        "type": "video",
+        "tags": ["social commentary", "video essay", "politics", "explainer"],
+        "length": 5,
+        "creator": "JasperDasper"
+    },
+    "a03": {
+        "name": "Adobe Must Die",
+        "description": "A long explainer about why we need more FOSS.",
+        "url": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
+        "type": "video",
+        "tags": ["history", "video essay", "finance", "FOSS"],
+        "length": 4.5,
+        "creator": "hbomberguy"
+    }
+}

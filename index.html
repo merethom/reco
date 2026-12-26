@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Recommendations</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,100..900&family=JetBrains+Mono:wght@100..800&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <main>
+            <header class="hero">
+                <p class="kicker">signal // curated</p>
+                <h1>Recommendations</h1>
+                <p class="intro">A few videos, articles, and other things worth your time. Filter by tag, sort the list, or open an entry for the details.</p>
+            </header>
+
+            <div class="controls">
+                <div>
+                    <p class="control-label">Tags</p>
+                    <div id="tag-filters"></div>
+                </div>
+            </div>
+
+            <div class="sort-bar">
+                <div class="custom-select" id="sort">
+                    <span class="control-label" id="sort-label">Sort</span>
+                    <button
+                        type="button"
+                        class="select-trigger"
+                        id="sort-trigger"
+                        aria-haspopup="listbox"
+                        aria-expanded="false"
+                        aria-labelledby="sort-label sort-value"
+                    >
+                        <span id="sort-value">Random</span>
+                    </button>
+                    <ul class="select-menu" id="sort-menu" role="listbox" hidden>
+                        <li role="option" data-value="random" aria-selected="true">Random</li>
+                        <li role="option" data-value="title" aria-selected="false">Title A–Z</li>
+                        <li role="option" data-value="length-asc" aria-selected="false">Length short to long</li>
+                        <li role="option" data-value="length-desc" aria-selected="false">Length long to short</li>
+                        <li role="option" data-value="tag" aria-selected="false">Tag A–Z</li>
+                    </ul>
+                </div>
+            </div>
+
+            <p id="status" hidden></p>
+
+            <section id="recommendations">
+                <template>
+                    <details>
+                        <summary>This is the summary</summary>
+                        <p class="meta">
+                            <span class="type"></span>
+                            <span class="creator"></span>
+                            <span class="length"></span>
+                        </p>
+                        <p class="description"></p>
+                        <ul class="tags"></ul>
+                        <div class="embed"></div>
+                        <a class="link" href="#" target="_blank" rel="noopener noreferrer">Open</a>
+                    </details>
+                </template>
+            </section>
+        </main>
+
+        <script src="script.js"></script>
+    </body>
+</html>
