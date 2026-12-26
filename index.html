@@ -3,11 +3,11 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <title>Recommendations</title>
+        <title>Food for thought</title>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link
-            href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,100..900&family=JetBrains+Mono:wght@100..800&display=swap"
+            href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@100..800&display=swap"
             rel="stylesheet"
         />
         <link rel="stylesheet" href="styles.css" />
@@ -15,21 +15,21 @@
     <body>
         <main>
             <header class="hero">
-                <p class="kicker">signal // curated</p>
-                <h1>Recommendations</h1>
-                <p class="intro">A few videos, articles, and other things worth your time. Filter by tag, sort the list, or open an entry for the details.</p>
+                <p class="kicker">//2026 edition</p>
+                <div class="rule" aria-hidden="true"></div>
+                <h1><span class="mark">**</span> Food for thought</h1>
+                <div class="rule" aria-hidden="true"></div>
+                <p class="intro">You asked for recommendations, so we delivered! Hope you enjoy some of the podcasts and videos we have found enjoyable or informative over the past year.</p>
             </header>
 
             <div class="controls">
-                <div>
-                    <p class="control-label">Tags</p>
-                    <div id="tag-filters"></div>
-                </div>
+                <p class="control-label">Tags</p>
+                <div id="tag-filters"></div>
             </div>
 
             <div class="sort-bar">
                 <div class="custom-select" id="sort">
-                    <span class="control-label" id="sort-label">Sort</span>
+                    <span class="control-label" id="sort-label">Filter by</span>
                     <button
                         type="button"
                         class="select-trigger"
@@ -45,7 +45,6 @@
                         <li role="option" data-value="title" aria-selected="false">Title A–Z</li>
                         <li role="option" data-value="length-asc" aria-selected="false">Length short to long</li>
                         <li role="option" data-value="length-desc" aria-selected="false">Length long to short</li>
-                        <li role="option" data-value="tag" aria-selected="false">Tag A–Z</li>
                     </ul>
                 </div>
             </div>
@@ -55,16 +54,18 @@
             <section id="recommendations">
                 <template>
                     <details>
-                        <summary>This is the summary</summary>
+                        <summary>
+                            <span class="kind-icon" aria-hidden="true"></span>
+                            <span class="card-title"></span>
+                        </summary>
                         <p class="meta">
-                            <span class="type"></span>
                             <span class="creator"></span>
                             <span class="length"></span>
+                            <a class="link" href="#" target="_blank" rel="noopener noreferrer">original link →</a>
                         </p>
                         <p class="description"></p>
-                        <ul class="tags"></ul>
                         <div class="embed"></div>
-                        <a class="link" href="#" target="_blank" rel="noopener noreferrer">Open</a>
+                        <ul class="tags"></ul>
                     </details>
                 </template>
             </section>

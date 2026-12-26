@@ -58,7 +58,7 @@ function formatLength(length) {
         return "";
     }
 
-    return `${hours} hr`;
+    return `${hours}hrs`;
 }
 
 function formatType(type) {
@@ -164,12 +164,20 @@ function renderTagFilters() {
     });
 }
 
+function typeIcon(type) {
+    if (type === "podcast") {
+        return '<svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="7" cy="7" r="1.4" fill="currentColor"/><path d="M4.2 4.2a4 4 0 0 0 0 5.6M9.8 4.2a4 4 0 0 1 0 5.6M2.4 2.4a6.4 6.4 0 0 0 0 9.2M11.6 2.4a6.4 6.4 0 0 1 0 9.2" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg>';
+    }
+
+    return '<svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="1.2" y="2.2" width="11.6" height="9.6" rx="1.2" stroke="currentColor" stroke-width="1.2"/><path d="M6 5.1v3.8L9.3 7 6 5.1Z" fill="currentColor"/></svg>';
+}
+
 function renderCard(item) {
     const clone = template.content.cloneNode(true);
     const card = clone.querySelector("details");
 
-    clone.querySelector("summary").textContent = item.name;
-    clone.querySelector(".type").textContent = formatType(item.type);
+    clone.querySelector(".kind-icon").innerHTML = typeIcon(item.type);
+    clone.querySelector(".card-title").textContent = item.name;
     clone.querySelector(".creator").textContent = item.creator || "";
     clone.querySelector(".length").textContent = formatLength(item.length);
     clone.querySelector(".description").textContent = item.description || "";
@@ -203,9 +211,9 @@ function renderCard(item) {
 
     const link = clone.querySelector(".link");
     link.href = item.url;
-    link.textContent = item.type === "video" ? "Watch on YouTube" : "Open";
 
     card.dataset.id = item.id;
+    card.dataset.type = item.type || "";
     return clone;
 }
 
@@ -221,8 +229,12 @@ function render() {
     }
 
     setStatus("");
-    items.forEach((item) => {
-        section.appendChild(renderCard(item));
+    items.forEach((item, index) => {
+        const card = renderCard(item);
+        section.appendChild(card);
+        if (index === 0) {
+            section.querySelector("details").open = true;
+        }
     });
 }
 
