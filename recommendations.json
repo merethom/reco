@@ -142,5 +142,23 @@
         "tags": ["history","social commentary","internet","memes","y2k"],
         "length": 0.75,
         "creator": "Jeffiot"
+    },
+    "a06": {
+        "name": "The Aesthetics of Fascism",
+        "description": "A beautiful and informative video. The creator's first, and so well done.",
+        "url": "https://www.youtube.com/watch?v=bxXIVt83hI0",
+        "type": "video",
+        "tags": ["history","aesthetics","politics","philosophy"],
+        "length": 0.5,
+        "creator": "Ben Hoerman"
+    },
+    "a07": {
+        "name": "The New Aesthetics of Fascism",
+        "description": "The equally good follow up video on 'The Aesthetics of Fascism' ",
+        "url": "https://www.youtube.com/watch?v=UD4_CaTufIU",
+        "type": "video",
+        "tags": ["history","aesthetics","politics","philosophy"],
+        "length": 0.75,
+        "creator": "Ben Hoerman"
     }
 }
