@@ -22,7 +22,7 @@
         "description": "A long explainer about why we need more FOSS.",
         "url": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
         "type": "video",
-        "tags": ["history", "video essay", "finance", "FOSS"],
+        "tags": ["history", "video essay", "finance", "FOSS", "longform"],
         "length": 4.5,
         "creator": "hbomberguy"
     },
@@ -52,5 +52,95 @@
         "tags": ["history", "y2k", "video essay"],
         "length": 2,
         "creator": "Defunctland"
+    },
+    "b01": {
+        "name": "Suffragette Jiu-Jitsu",
+        "description": "A hilarious exploration of how suffragettes in Edwardian Britain ended up learning jiu-jitsu to quite literally fight for their right to vote.",
+        "url": "https://open.spotify.com/episode/6zSBwPnLTWtZXvERJcTa0q",
+        "type": "podcast",
+        "tags": ["history", "podcast", "social commentary","women's rights", "elections"],
+        "length": 1.25,
+        "creator": "In Bed With the Right"
+    },
+    "b02": {
+        "name": "The Lord of the Rings, with Michael Lutz",
+        "description": "A deconstruction of the right-wing appropriation of Tolkein's works, along with a history of how Tolkein's books were received at their time of writing.",
+        "url": "https://open.spotify.com/episode/4VPSSgI8eCs24AHwf0qqgs",
+        "type": "podcast",
+        "tags": ["history", "podcast", "social commentary","women's rights", "elections"],
+        "length": 1.25,
+        "creator": "In Bed With the Right"
+    },
+    "b03": {
+        "name": "That Time Disney Ruined Kiki's Delivery Service",
+        "description": "Since you've probably watched the movie a bunch with Isabella, here's an interesting look at how the English dub completely changes (and Westernizes) a lot of the core narrative and character aspects of Kiki's Delivery Service.",
+        "url": "https://www.youtube.com/watch?v=d5mO-obJdTQ",
+        "type": "video",
+        "tags": ["media analysis","animation", "language"],
+        "length": 1,
+        "creator": "CJ the X"
+    },
+    "b04": {
+        "name": "Etymology Nerd’s Algospeak: Double Plus UnGood",
+        "description": "A linguist fact-checks a bad book about how algorithms are changing language. It was satisfying to see all the sweeping, unsubstantiated claims get debunked.",
+        "url": "https://www.youtube.com/watch?v=7z5TXctHcSA",
+        "type": "video",
+        "tags": ["books","social commentary", "language", "algorithms"],
+        "length": 1,
+        "creator": "Language Jones"
+    },
+    "b05": {
+        "name": "The nuclear disaster we haven't learned from",
+        "description": "Detailed look at the Fukushima Daiichi nuclear disaster, and how some surprising engineering choices prevented from being WAY worse.",
+        "url": "https://youtu.be/YgZdmH_iDns?si=ui3FHrQ35CnNenqV",
+        "type": "video",
+        "tags": ["history","civil engineering","longform","video essay","disaster"],
+        "length": 2.25,
+        "creator": "HGModernism"
+    },
+    "b06": {
+        "name": "Why It's Rude to Suck at Warcraft",
+        "description": "A fascinating look at how much peer pressure influences how people play online games. Using World of Warcraft as an example, the essay goes over the many ways people push themselves to become 'good teammates', and questions why people invest so much time trying to shape the virtual spaces of these games.",
+        "url": "https://youtu.be/BKP1I7IocYU?si=WtPNh-IWMYyg0Vgw",
+        "type": "video",
+        "tags": ["social commentary","gaming","video essay"],
+        "length": 1.5,
+        "creator": "Folding Ideas"
+    },
+    "b07": {
+        "name": "Did Disney Really Steal Aladdin?",
+        "description": "Did Disney steal the whole idea of making an Aladdin movie from Richard Williams? It's complicated, and interesting.",
+        "url": "https://www.youtube.com/watch?v=44chgavSaKA",
+        "type": "video",
+        "tags": ["media analysis","animation","IP Dispute"],
+        "length": 1,
+        "creator": "Lindsay Ellis"
+    },
+    "b08": {
+        "name": "The Fair That Keeps Outliving Its Purpose | The Story of the CNE",
+        "description": "Neat little history of the CNE in Toronto.",
+        "url": "https://www.youtube.com/watch?v=X8nwrzf0OzA",
+        "type": "video",
+        "tags": ["history","civil engineering"],
+        "length": 0.5,
+        "creator": "Praeteritum"
+    },
+    "b09": {
+        "name": "The Internet We Lost",
+        "description": "A history of how endearing and quirky the early internet was, and how it eventually became so homogenized. On a more optimistic note, this also includes info on some of the movements to bring back that lost feeling of individuality and expression on the web.",
+        "url": "https://youtu.be/Q9tndlvdrwI?si=-S8B-Fl0Cx5hp_sD",
+        "type": "video",
+        "tags": ["history","social commentary","the internet"],
+        "length": 0.75,
+        "creator": "Izzzyzzz"
+    },
+    "b10": {
+        "name": "no one knows who created skull trumpet (until now)",
+        "description": "Watch someone get hyperfixated on the history of one specific animated GIF from early meme culture.",
+        "url": "https://youtu.be/ZYcHOEjGzPA?si=Hw5DcrfuXE2jqvgQ",
+        "type": "video",
+        "tags": ["history","social commentary","the internet"],
+        "length": 0.75,
+        "creator": "Jeffiot"
     }
 }
